@@ -1,0 +1,29 @@
+# Gradle
+*.iml
+.gradle/
+/build/
+app/build/
+/captures/
+
+# Local config
+local.properties
+
+# IDE
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Keystore (never commit signing keys)
+*.jks
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db

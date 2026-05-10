@@ -6,11 +6,15 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Toast;
 
-import androidx.appcompat.app.AppCompatActivity;
-
+import com.example.fitapp.BaseActivity;
 import com.example.fitapp.R;
 
-public class EntryActivity extends AppCompatActivity {
+public class EntryActivity extends BaseActivity {
+
+    @Override
+    protected int getSelfMenuItemId() {
+        return R.id.menu_calculator;
+    }
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

@@ -4,11 +4,14 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
 
-import androidx.appcompat.app.AppCompatActivity;
-
 import com.example.fitapp.calculator.EntryActivity;
 
-public class MainActivity extends AppCompatActivity {
+public class MainActivity extends BaseActivity {
+
+    @Override
+    protected int getSelfMenuItemId() {
+        return R.id.menu_home;
+    }
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

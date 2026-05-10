@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_home"
+        android:title="Home"
+        android:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_calculator"
+        android:title="Calculator"
+        android:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_rating"
+        android:title="Rating"
+        android:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_history"
+        android:title="History"
+        android:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_settings"
+        android:title="Settings"
+        android:showAsAction="never" />
+
+</menu>

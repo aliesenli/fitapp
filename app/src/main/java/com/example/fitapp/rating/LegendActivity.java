@@ -26,7 +26,7 @@ public class LegendActivity extends BaseActivity {
 
         List<String> names = new ArrayList<>();
         for (BMI.Category cat : BMI.CATEGORIES) {
-            names.add(cat.getFullName());
+            names.add(cat.getFullName(this));
         }
 
         ArrayAdapter<String> adapter = new ArrayAdapter<>(
@@ -38,10 +38,10 @@ public class LegendActivity extends BaseActivity {
         listView.setOnItemClickListener((parent, view, position, id) -> {
             BMI.Category cat = BMI.CATEGORIES.get(position);
             Intent intent = new Intent(this, DetailActivity.class);
-            intent.putExtra(DetailActivity.EXTRA_GENERAL, cat.general);
-            intent.putExtra(DetailActivity.EXTRA_SPECIFIC, cat.specific);
-            intent.putExtra(DetailActivity.EXTRA_MIN, cat.min);
-            intent.putExtra(DetailActivity.EXTRA_MAX, cat.max);
+            intent.putExtra(DetailActivity.EXTRA_GENERAL,  getString(cat.generalRes));
+            intent.putExtra(DetailActivity.EXTRA_SPECIFIC, cat.specificRes != 0 ? getString(cat.specificRes) : "");
+            intent.putExtra(DetailActivity.EXTRA_MIN,      cat.min);
+            intent.putExtra(DetailActivity.EXTRA_MAX,      cat.max);
             startActivity(intent);
         });
     }

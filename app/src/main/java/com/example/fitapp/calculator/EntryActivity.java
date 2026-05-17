@@ -30,7 +30,7 @@ public class EntryActivity extends BaseActivity {
             String heightText = etHeight.getText().toString().trim();
 
             if (weightText.isEmpty() || heightText.isEmpty()) {
-                Toast.makeText(this, "Bitte alle Felder ausfüllen.", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, getString(R.string.entry_toast_empty), Toast.LENGTH_SHORT).show();
                 return;
             }
 
@@ -39,12 +39,12 @@ public class EntryActivity extends BaseActivity {
                 weight = Double.parseDouble(weightText);
                 height = Double.parseDouble(heightText);
             } catch (NumberFormatException e) {
-                Toast.makeText(this, "Bitte gültige Zahlen eingeben.", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, getString(R.string.entry_toast_invalid), Toast.LENGTH_SHORT).show();
                 return;
             }
 
             if (weight <= 0 || height <= 0) {
-                Toast.makeText(this, "Werte müssen grösser als 0 sein.", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, getString(R.string.entry_toast_positive), Toast.LENGTH_SHORT).show();
                 return;
             }
 

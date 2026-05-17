@@ -1,3 +1,76 @@
 <resources>
-    <string name="app_name">fitapp</string>
+    <string name="app_name">FitApp</string>
+
+    <!-- Menu -->
+    <string name="menu_home">Home</string>
+    <string name="menu_calculator">Calculator</string>
+    <string name="menu_rating">Rating</string>
+    <string name="menu_history">History</string>
+    <string name="menu_settings">Settings</string>
+
+    <!-- MainActivity -->
+    <string name="main_title">Welcome to FitApp</string>
+    <string name="main_what_is_bmi">What is BMI?</string>
+    <string name="main_bmi_description">The Body Mass Index (BMI) is a measure that relates body weight to body height. It is used as a reference value for assessing body weight in medicine and nutritional counselling.</string>
+    <string name="main_formula_title">Calculation Formula</string>
+    <string name="main_formula_body">BMI = m / l²\n\nm = body mass in kilograms (kg)\nl = body height in metres (m)</string>
+    <string name="main_btn_calculate">Calculate BMI</string>
+
+    <!-- EntryActivity -->
+    <string name="entry_title">Calculate BMI</string>
+    <string name="entry_label_weight">Body mass (kg)</string>
+    <string name="entry_hint_weight">e.g. 75</string>
+    <string name="entry_label_height">Body height (cm)</string>
+    <string name="entry_hint_height">e.g. 175</string>
+    <string name="entry_btn_calculate">Calculate</string>
+    <string name="entry_toast_empty">Please fill in all fields.</string>
+    <string name="entry_toast_invalid">Please enter valid numbers.</string>
+    <string name="entry_toast_positive">Values must be greater than 0.</string>
+
+    <!-- ResultActivity -->
+    <string name="result_title">Your Result</string>
+    <string name="result_category_prefix">Category: </string>
+    <string name="result_btn_detail">Show category detail</string>
+    <string name="result_btn_back">Back</string>
+
+    <!-- LegendActivity -->
+    <string name="legend_title">BMI Categories</string>
+
+    <!-- DetailActivity -->
+    <string name="detail_title">Category Detail</string>
+    <string name="detail_label_general">General category</string>
+    <string name="detail_label_specific">Specific category</string>
+    <string name="detail_label_min">Minimum value (BMI)</string>
+    <string name="detail_label_max">Maximum value (BMI)</string>
+
+    <!-- OverviewActivity -->
+    <string name="overview_title">History</string>
+
+    <!-- SettingsActivity -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_btn_users">Manage Users</string>
+    <string name="settings_btn_new_login">New Login</string>
+    <string name="settings_dialog_title">New Login</string>
+    <string name="settings_dialog_hint">Login name</string>
+    <string name="settings_dialog_ok">OK</string>
+    <string name="settings_dialog_cancel">Cancel</string>
+    <string name="settings_toast_empty_login">Login name must not be empty.</string>
+
+    <!-- UsersActivity -->
+    <string name="users_title">Users</string>
+
+    <!-- BMI Categories — general -->
+    <string name="bmi_cat_underweight">Underweight</string>
+    <string name="bmi_cat_normal">Normal weight</string>
+    <string name="bmi_cat_overweight">Overweight</string>
+    <string name="bmi_cat_obese">Obese</string>
+
+    <!-- BMI Categories — specific -->
+    <string name="bmi_sub_very_severe">Very severe</string>
+    <string name="bmi_sub_severe">Severe</string>
+    <string name="bmi_sub_moderate">Moderate</string>
+    <string name="bmi_sub_mild">Mild</string>
+    <string name="bmi_sub_obese_moderate">Moderate (Grade I)</string>
+    <string name="bmi_sub_obese_severe">Severe (Grade II)</string>
+    <string name="bmi_sub_obese_very_severe">Very severe (Grade III)</string>
 </resources>

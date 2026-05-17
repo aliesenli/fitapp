@@ -37,14 +37,14 @@ public class ResultActivity extends BaseActivity {
         Button btnDetail       = findViewById(R.id.btnDetail);
 
         tvBmiValue.setText(String.format("BMI: %.2f", bmi.getValue()));
-        tvBmiCategory.setText("Kategorie: " + category.getFullName());
+        tvBmiCategory.setText(getString(R.string.result_category_prefix) + category.getFullName(this));
 
         btnBack.setOnClickListener(v -> finish());
 
         btnDetail.setOnClickListener(v -> {
             Intent intent = new Intent(this, DetailActivity.class);
-            intent.putExtra(DetailActivity.EXTRA_GENERAL,  category.general);
-            intent.putExtra(DetailActivity.EXTRA_SPECIFIC, category.specific);
+            intent.putExtra(DetailActivity.EXTRA_GENERAL,  getString(category.generalRes));
+            intent.putExtra(DetailActivity.EXTRA_SPECIFIC, category.specificRes != 0 ? getString(category.specificRes) : "");
             intent.putExtra(DetailActivity.EXTRA_MIN,      category.min);
             intent.putExtra(DetailActivity.EXTRA_MAX,      category.max);
             startActivity(intent);

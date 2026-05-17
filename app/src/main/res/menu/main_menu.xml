@@ -3,27 +3,27 @@
 
     <item
         android:id="@+id/menu_home"
-        android:title="Home"
+        android:title="@string/menu_home"
         android:showAsAction="never" />
 
     <item
         android:id="@+id/menu_calculator"
-        android:title="Calculator"
+        android:title="@string/menu_calculator"
         android:showAsAction="never" />
 
     <item
         android:id="@+id/menu_rating"
-        android:title="Rating"
+        android:title="@string/menu_rating"
         android:showAsAction="never" />
 
     <item
         android:id="@+id/menu_history"
-        android:title="History"
+        android:title="@string/menu_history"
         android:showAsAction="never" />
 
     <item
         android:id="@+id/menu_settings"
-        android:title="Settings"
+        android:title="@string/menu_settings"
         android:showAsAction="never" />
 
 </menu>

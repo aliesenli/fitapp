@@ -1,0 +1,12 @@
+<resources>
+    <!-- MainActivity -->
+    <string name="main_bmi_description">Der Body Mass Index (BMI) ist eine Kennzahl, die das Verhältnis von Körpergewicht zur Körpergrösse beschreibt. Er dient als Orientierungswert zur Einschätzung des Körpergewichts und wird in der Medizin und Ernährungsberatung eingesetzt.</string>
+
+    <!-- EntryActivity -->
+    <string name="entry_toast_invalid">Bitte gültige Zahlen eingeben.</string>
+    <string name="entry_toast_positive">Werte müssen grösser als 0 sein.</string>
+
+    <!-- BMI Categories — specific -->
+    <string name="bmi_sub_moderate">Mässig</string>
+    <string name="bmi_sub_obese_moderate">Mässig (Grad I)</string>
+</resources>

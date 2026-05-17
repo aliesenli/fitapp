@@ -13,7 +13,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Willkommen bei FitApp"
+            android:text="@string/main_title"
             android:textSize="26sp"
             android:textStyle="bold"
             android:layout_marginBottom="24dp" />
@@ -21,7 +21,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Was ist der BMI?"
+            android:text="@string/main_what_is_bmi"
             android:textSize="18sp"
             android:textStyle="bold"
             android:layout_marginBottom="8dp" />
@@ -29,14 +29,14 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Der Body Mass Index (BMI) ist eine Kennzahl, die das Verhältnis von Körpergewicht zur Körpergrösse beschreibt. Er dient als Orientierungswert zur Einschätzung des Körpergewichts und wird in der Medizin und Ernährungsberatung eingesetzt."
+            android:text="@string/main_bmi_description"
             android:textSize="15sp"
             android:layout_marginBottom="24dp" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Berechnungsformel"
+            android:text="@string/main_formula_title"
             android:textSize="18sp"
             android:textStyle="bold"
             android:layout_marginBottom="8dp" />
@@ -44,7 +44,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="BMI = m / l²\n\nm = Körpermasse in Kilogramm (kg)\nl = Körperlänge in Metern (m)"
+            android:text="@string/main_formula_body"
             android:textSize="15sp"
             android:fontFamily="monospace"
             android:layout_marginBottom="32dp" />
@@ -53,7 +53,7 @@
             android:id="@+id/btnCalculate"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="BMI berechnen" />
+            android:text="@string/main_btn_calculate" />
 
     </LinearLayout>
 </ScrollView>

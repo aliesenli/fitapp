@@ -9,7 +9,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Ihr Ergebnis"
+        android:text="@string/result_title"
         android:textSize="22sp"
         android:textStyle="bold"
         android:layout_marginBottom="40dp" />
@@ -33,13 +33,13 @@
         android:id="@+id/btnDetail"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Kategorie-Detail anzeigen"
+        android:text="@string/result_btn_detail"
         android:layout_marginBottom="12dp" />
 
     <Button
         android:id="@+id/btnBack"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Zurück" />
+        android:text="@string/result_btn_back" />
 
 </LinearLayout>
